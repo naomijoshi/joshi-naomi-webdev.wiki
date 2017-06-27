@@ -1,6 +1,6 @@
 # Project Description
 ## Problem Statement
-Automate the process of buying insurance policies and remove manual intervention of agents in the insurance biz.
+Automate the process of buying insurance policies and remove manual intervention of agents in the insurance business.
 
 ## Proposed Solution Description
 Provide a life insurance website for users that will recommend them insurance products based on their income, enable them to fill out an application and buy a policy after their application is approved by an approver (underwriter). 
