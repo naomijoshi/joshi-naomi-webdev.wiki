@@ -45,3 +45,8 @@ Provide a life insurance website for users that will recommend them insurance pr
 * CRUD on products
 * CRUD on health question bank
 * RUD on customers
+
+## Proposed APIs
+* PDFiller https://docs.pdffiller.com/
+* Google Maps
+* Google Search
