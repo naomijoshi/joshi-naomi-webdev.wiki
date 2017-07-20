@@ -48,5 +48,5 @@ Provide a life insurance website for users that will recommend them insurance pr
 
 ## Proposed APIs
 * PDFiller https://docs.pdffiller.com/
-* Google Maps
+* Google Maps Autocomplete
 * Google Search
