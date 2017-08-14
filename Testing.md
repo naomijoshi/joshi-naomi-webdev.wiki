@@ -21,9 +21,10 @@ Admin dashboard is visible after admin login. The sidebar has 2 more nav links c
 3. Choose **yes** to get quote (check products available) or **no** to continue filling the application
 4. Fill all the details in the form(name, health plan to buy, payment freq) and click on NEXT.
 5. Reach step 3 and click submit.
-6. A success message will appear. Click on **Go to sign the document** 
-7. You will be redirected to 3rd party DocuSign page to sign the application document generated. (3rd party API integration)
-8. After signing the document you will be redirected to the dashboard and can see the new application submitted as a blue toggle
+6. If alice does not have her profile complete (phone,address,DOB and gender), there will be a message to ask her to complete the profile first.
+7. Otherwise, a success message will appear. Click on **Go to sign the document** 
+8. You will be redirected to 3rd party DocuSign page to sign the application document generated. (3rd party API integration)
+9. After signing the document you will be redirected to the dashboard and can see the new application submitted as a blue toggle
 
 # Use Case 2
 1. Bob logins in as approver
