@@ -13,3 +13,19 @@ Bob is an approver of the health insurance applications.. After logging he can s
 
 ### Login as admin
 Admin dashboard is visible after admin login. The sidebar has 2 more nav links called 'Manage Products' and 'Manage Users'. These 2 links lets the admin perform CRUD on products(health insurance plans) and all users. The dashboard also has all the policies and application submitted by any user. Admin can also perform CRUD on applications and policies
+
+# Use Case 1
+
+# Use Case 2
+
+
+# Use Case 3
+
+
+# Use Case 4
+
+
+# Use Case 5
+
+
+# Use Case 6
